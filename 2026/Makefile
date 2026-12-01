@@ -1,6 +1,6 @@
 CC       := clang
-CFLAGS   := -std=c17 -O3 -march=native -flto -DNDEBUG -Wall -Wextra
-DBGFLAGS := -std=c17 -O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer -Wall -Wextra
+CFLAGS   := -std=c17 -O3 -mcpu=native -flto -DNDEBUG -Wall -Wextra
+DBGFLAGS := -std=c17 -O1 -g -fsanitize=address,undefined,unsigned-integer-overflow -fno-omit-frame-pointer -Wall -Wextra
 LDFLAGS  := -lm
 
 DAY      ?= 1
